@@ -1,0 +1,70 @@
+
+/* Default: Show GET LOST */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #222;
+    font-family: Arial, sans-serif;
+}
+
+.login-container {
+    display: none;
+}
+
+.get-lost {
+    display: block;
+    color: red;
+    font-size: 30px;
+}
+
+/* Only show login at 444px x 444px */
+@media screen and (width: 444px) and (height: 444px) {
+
+    body {
+        background: #f0f0f0;
+    }
+
+    .login-container {
+        display: block;
+        width: 300px;
+        padding: 25px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 0 15px #aaa;
+    }
+
+    .login-container h2 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .login-container input {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    .login-container button {
+        width: 100%;
+        padding: 10px;
+        background: blue;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .get-lost {
+        display: none;
+    }
+}
